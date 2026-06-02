@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <meta charset="UTF-8">
+        <title>Доставка и оплата</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <div class="wrapper">
+            <header class="header">
+
+                <div class="header-top">
+                    <div class="header-info">
+                        <p>С 9:00-21:00 (ежедневно)</p>
+                        <p>+7 (495) 032 08 12</p>
+                    </div>
+                    <div class="header-city">
+                        <img src="images/CityMareker.svg">
+                        <p>Москва</p>
+                    </div>
+                    <div class="header-search">
+                        <img src="images/SearchIcon.svg">
+                        <input type="text" id="search" placeholder="Поиск...">
+                    </div>
+                    <div class="header-actions">
+                        <button type="submit" id="call">Заказать звонок</button>
+                        <a href="#">
+                            <img src="images/ShoppingIcon.svg">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="header-bottom">
+
+                    <div class="logo">
+                        <img id="logo" src="images/Logo.png">
+                    </div>
+
+                    <nav class="nav">
+                        <ul class="menu">
+                            <li class="catalog">
+                                <a href="#">
+                                    Каталог
+                                    <img src="images/ArrowIcon.svg">
+                                </a>
+                            </li>
+                            <li><a href="#">О компании</a></li>
+                            <li><a href="#">Услуги</a></li>
+                            <li><a href="#">Преимущества</a></li>
+                            <li><a href="#">Оплата и доставка</a></li>
+                            <li><a href="#">Отзывы</a></li>
+                            <li><a href="#">Вопросы и ответы</a></li>
+                            <li><a href="#">Контакты</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+            </header>
+
+            <menu class="bread-crumbs">
+                <ul class="menu2">
+                    <li class="main">
+                        <a href="#">Главная</a>
+                        <img src="images/ArrowIcon2.svg">
+                    </li>
+                    <li><a href="#">Оплата и доставка</a></li>
+                </ul>
+            </menu>
+
+            <img src="images/img.png" id="img">
+            <h2>ОПЛАТА ТОВАРА</h2>
+
+            <div class="payment">
+                <div class="payment-card">
+                    <div class="card-header">
+                        <p class="title">Оплата наличными</p>
+                        <img src="images/icon _wallet_.svg">
+                    </div>
+                    <p class="description">
+                        При получении товара на складе или курьеру
+                    </p>
+                </div>
+                <div class="payment-card">
+                    <div class="card-header">
+                        <p class="title">Банковской картой</p>
+                        <img src="images/icon _card_.svg">
+                    </div>
+                    <p class="description">
+                        При получении товара на складе или курьеру
+                    </p>
+                    <div class="payment-icons">
+                        <img src="images/icon _Visa_.svg">
+                        <img src="images/icon _MasterCard_.svg">
+                        <img src="images/icon _mir_.svg">
+                        <img src="images/Icon SBP.svg">
+                    </div>
+                </div>
+                <div class="payment-card">
+                    <div class="card-header">
+                        <p class="title">Безналичный расчет</p>
+                        <img src="images/icon _money refund dollar_.svg">
+                    </div>
+                    <p class="description">
+                        Безналичная оплата по выставленнмоу счету
+                    </p>
+                </div>
+            </div>
+            <div class="payment" id="payment-container"></div>
+
+            <h2 id="delivery">ДОСТАВКА ТОВАРА</h2>
+            <p>Доставка товара осуществляется по тарифам в течение 1-2 рабочих дней</p>
+
+            <div class="delivery">
+                <div class="delivery-card">
+                    <div class="card-header">
+                        <p class="title">Тарифная зона 0 - 1800 Р</p>
+                    </div>
+                    <p class="description">
+                        Доставка по Москве (кроме Новой Москвы и Зеленограда)
+                    </p>
+                </div>
+                <div class="delivery-card">
+                    <div class="card-header">
+                        <p class="title">Тарифная зона 1 - 3500 Р</p>
+                    </div>
+                    <p class="description">
+                        Действует в пределах 30 км от МКАД
+                    </p>
+                </div>
+                <div class="delivery-card">
+                    <div class="card-header">
+                        <p class="title">Тарифная зона 2 - 4500 Р</p>
+                    </div>
+                    <p class="description">
+                        Действует по всей территории Московской области, Новой Москвы и г. Зеленограда
+                    </p>
+                </div>
+                <div class="delivery-card">
+                    <div class="card-header">
+                        <p class="title">Тарифная зона 3 - 1200 Р</p>
+                    </div>
+                    <p class="description">
+                        Доставка до транспортной компании в Москве
+                    </p>
+                </div>
+            </div>
+            <div class="delivery" id="delivery-container"></div>
+
+            <p id="notice">* Отправка товара в регионы, осуществляется в течение 1-2 дней,
+                только после 100% оплаты заказа. Доставка в регионы осуществляется
+                транспортной компанией по выбору заказчика. Стоимость доставки в ваш город
+                определяется индивидуально перевозчиком и оплачивается клиентом при получении товара.
+            </p>
+
+            <form id="questions-form" enctype="multipart/form-data" method="post">
+                <fieldset class="ramka">
+                    <h2 id="questions">ОСТАЛИСЬ ВОПРОСЫ ИЛИ НУЖНА ПОМОЩЬ С ВЫБОРОМ?</h2>
+                    <p class="contact">Оставьте, пожалуйста, свои контакты, и мы перезвоним в ближайшее время</p>
+
+                    <div id="formErrors" style="color: red; margin-bottom: 15px; text-align: center;"></div>
+
+                    <div class="form-row">
+                        <input type="text" id="name" placeholder="Имя">
+
+                        <input type="text" id="phone" placeholder="+7(___) ___ __ __">
+
+                        <button type="submit" id="submitBtn">Перезвоните мне</button>
+                    </div>
+                    
+                    <div class="agreement-block">
+                        <input type="checkbox" id="agreement">
+                        <label for="agreement">Даю согласие на обработку персональных данных</label>
+                    </div>
+                </fieldset>
+            </form>
+
+            <form id="add-form" enctype="multipart/form-data" method="post">
+                <fieldset class="ramka">
+                    <h2 id="variant">ДОБАВИТЬ ВАРИАНТ ОПЛАТЫ/ДОСТАВКИ</h2>
+                    <p class="notice-form">Здесь вы можете добавить удобный для вас способ оплаты/доставки</p>
+
+                    <div id="addFormErrors" style="color: red; margin-bottom: 15px; text-align: center;"></div>
+
+                    <div class="form-row">
+                        <input type="text" id="title-form" placeholder="Название">
+
+                        <input type="text" id="description-form" placeholder="Описание">
+                    
+                        <div id="icon-block">
+                            <input type="text" id="image-form" placeholder="Путь к иконке">
+                        </div>
+                    </div>
+
+                    <div class="radio-block">
+                        <input type="radio" id="payment-radio" name="variant-type" value="payment">
+                        <label for="payment-radio">Оплата</label>
+
+                        <input type="radio" id="delivery-radio" name="variant-type" value="delivery">
+                        <label for="delivery-radio">Доставка</label>
+                    </div>
+
+                    <div class="button-block">
+                        <button type="submit" id="submitBtn">Добавить вариант</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <footer class="footer">
+                <div class="reviews">
+                    <img src="images/Logo.png">
+                    <div class="rating">
+                        <img src="images/Rating.svg">
+                        <p>Рейтинг организаций в Яндексе</p>
+                    </div>
+                    <p class="privacy">Политика конфиденциальности</p>
+                </div>
+                <div class="mini-menu">
+                    <a href="#">Каталог</a>
+                    <a href="#">О компании</a>
+                    <a href="#">Услуги</a>
+                    <a href="#">Преимущества</a>
+                    <div class="payment-block">
+                        <p>Способы оплаты</p>
+                        <div class="footer-payment-icons">
+                            <img src="images/icon _Visa_.svg">
+                            <img src="images/icon _MasterCard_.svg">
+                            <img src="images/icon _mir_.svg">
+                            <img src="images/Icon SBP.svg">
+                        </div>
+                    </div>
+                </div>
+                <div class="mini-menu">
+                    <a href="#">Каталог</a>
+                    <a href="#">О компании</a>
+                    <a href="#">Услуги</a>
+                    <a href="#">Преимущества</a>
+                </div>
+                <div class="payment-delivery">
+                    <a href="#">Оплата и доставка</a>
+                    <a href="#">Отзывы</a>
+                    <a href="#">Вопросы и ответы</a>
+                    <a href="#">Контакты</a>
+                </div>
+                <div class="feedback">
+                    <p>+7 (495) 032 08 12</p>
+                    <p>hello@royce-spc.ru</p>
+                    <div class="feedback-icons">
+                        <a href="#"><img src="images/icon _VK_.svg"></a>
+                        <a href="#"><img src="images/icon _logo instagram_.svg"></a>
+                        <a href="#"><img src="images/icon _facebook_.svg"></a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </body>
+</html>
